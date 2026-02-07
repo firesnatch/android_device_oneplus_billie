@@ -1,4 +1,5 @@
 # Android device tree for OnePlus Nord N10 5G (billie)
+Lineage-20.0
 
 ```
 #
